@@ -19,7 +19,7 @@
 * 2 PWM Output: Employs analogWrite() on designated pins to simulate varying voltage levels, controlling the brightness of individual Red, Green, and Blue channels.
 * 3 Color Mixing: Independently reads three potentiometers to create any custom color by blending different intensities of the RGB spectrum.
 * 4 Serial Debugging: Streams real-time mapped values to the Serial Monitor, allowing for precise calibration and troubleshooting of the sensor range.
-* 5 System Stability: Includes a $100ms$ delay to prevent "jitter" in the analog readings and ensure a smooth visual transition between colors.
+* 5 System Stability: Includes a 100ms delay to prevent "jitter" in the analog readings and ensure a smooth visual transition between colors.
 
 Link - https://www.tinkercad.com/things/hr8qMFbS6lS-rgbs-controlling-using-potientiometer
 
@@ -44,9 +44,9 @@ Link - https://www.tinkercad.com/things/flIgxxMt8HS-reaction-time-tester
 ### Why I chose it: To demonstrate the link between Analog inputs and Digital numbering systems used in low-level computing.
 
 ### Components & Roles:
-* 1 Potentiometer: Provides the variable analog input ($0$–$5V$).
+* 1 Potentiometer: Provides the variable analog input (0–5V).
 * 2 Arduino Uno: Maps the voltage to Hex logic and controls the output.
-* 3 4 LEDs ($1, 2, 4, 8$): Act as a physical Binary visualizer for the Hex digit.
+* 3 4 LEDs (1, 2, 4, 8): Act as a physical Binary visualizer for the Hex digit.
 * 4 Serial Monitor: Displays real-time data for precise debugging.
 
 ### Challenges & Solutions:
@@ -71,7 +71,7 @@ Link - https://www.tinkercad.com/things/flIgxxMt8HS-reaction-time-tester
            
      The Solution:
 
-           I wrote a simple "if" rule: If the number is less than $16$, force the computer to print a 0 first.
+           I wrote a simple "if" rule: If the number is less than 16, force the computer to print a 0 first.
            Now it always shows two digits (like 0F or 05).
            
  ###   3 The "Light Bulb" Logic:
